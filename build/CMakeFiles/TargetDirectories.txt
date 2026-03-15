@@ -1,0 +1,3 @@
+/home/aarush/Development/projects/pong-game/build/CMakeFiles/pong.dir
+/home/aarush/Development/projects/pong-game/build/CMakeFiles/edit_cache.dir
+/home/aarush/Development/projects/pong-game/build/CMakeFiles/rebuild_cache.dir
