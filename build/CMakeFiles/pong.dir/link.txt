@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/pong.dir/link.d CMakeFiles/pong.dir/main.c.o -o pong  /usr/lib/libraylib.so -L/usr/lib -lraylib
